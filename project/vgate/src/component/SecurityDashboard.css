@@ -1,0 +1,84 @@
+.security-container {
+padding: 30px;
+background: #eef2f7;
+min-height: 100vh;
+}
+
+
+.title {
+text-align: center;
+margin-bottom: 25px;
+font-size: 28px;
+color: #2c3e50;
+font-weight: bold;
+}
+
+
+.table-wrapper {
+overflow-x: auto;
+}
+
+
+.security-table {
+width: 100%;
+border-collapse: collapse;
+background: white;
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+
+.security-table th {
+background: #f8f9fc;
+padding: 12px;
+font-size: 15px;
+color: #34495e;
+text-align: left;
+border-bottom: 1px solid #ddd;
+}
+
+
+.security-table td {
+padding: 10px;
+font-size: 14px;
+color: #333;
+border-bottom: 1px solid #eee;
+}
+
+
+.student-img {
+width: 55px;
+height: 55px;
+border-radius: 6px;
+object-fit: cover;
+}
+
+
+.empty-msg {
+text-align: center;
+padding: 20px;
+color: #777;
+font-size: 16px;
+}
+
+
+.submit-btn {
+margin-top: 20px;
+display: block;
+margin-left: auto;
+margin-right: auto;
+background: #27ae60;
+padding: 12px 25px;
+border: none;
+border-radius: 8px;
+color: white;
+font-size: 16px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+
+.submit-btn:hover {
+background: #2ecc71;
+}
